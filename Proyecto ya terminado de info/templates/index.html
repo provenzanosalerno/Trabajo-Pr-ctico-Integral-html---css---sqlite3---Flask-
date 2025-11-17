@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios del Vehículo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Mecánicos SP</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<main>
+    <div id="inicio">
+        <h2>Tu taller de confianza</h2>
+        <p>En Mecánicos SP ofrecemos servicios de reparación y mantenimiento para todo tipo de vehículos. Trae tu gran vehiculo por un mantenimiento general o servicio especifico.</p>
+    </div>
+
+    <div id="servicios">
+        <h2>Servicios</h2>
+
+        {% for row in rows %}
+        <h2>ID Servicio: {{ row.id }}</h2>
+        <p>Vehículo patente: {{ row.patente }}</p>
+        <p>Tipo de servicio: {{ row.tipo_servicio }}</p>
+        <p>Costo: {{ row.costo }}</p>
+        <p>Fecha: {{ row.fecha }}</p>
+
+    <img src="{{ url_for('static', filename='imagenes/' + row.imagen_servicio) }}" 
+         alt="Servicio" width="200">
+
+    <hr>
+        {% endfor %}
+
+    <div id="contacto">
+        <h2>Ubicación</h2>
+        <p>Nos encontramos en: Dr Riva 1646, entre Quintana, Pres Roca y España</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d2645.2152667959763!2d-60.65537346053543!3d-32.981907729757715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2sar!4v1761865609048!5m2!1ses!2sar"
+    width="500"
+    height="350"
+    ></iframe>
+    </div>
+</main>
+    <footer>
+        <p>&copy; 2025 Mecánicos SP - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>

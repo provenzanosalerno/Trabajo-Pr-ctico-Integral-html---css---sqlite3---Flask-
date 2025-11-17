@@ -1,0 +1,60 @@
+.menu {
+    display: flex;
+    flex-direction: row;      
+    justify-content: center;  
+    gap: 20px;                
+    padding: 10px;
+}
+
+.menu li {
+    list-style: none;
+}
+
+.menu li a{
+    text-decoration: none;
+       font-size: 20px; 
+       color:  red
+}
+
+h1 {
+    font-size: 60px;
+    text-align: center;
+    color: rgb(6, 11, 107)
+}
+
+h2 {
+    font-size: 30px;
+    text-align: center;
+    color: rgb(55, 38, 199)
+}
+
+h3 {
+    font-size: 20px;
+    text-align: center;
+    color: rgb(102, 89, 228)
+}
+
+p {
+    font-size: 20px;
+    text-orientation: center;
+    color: rgb(125, 133, 201)
+}
+
+.acomodar {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    margin-bottom: 15px;
+}
+
+
+img {
+    width: 250px;
+    height: 250px;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: rgb(240, 220, 240);
+}
